@@ -27,16 +27,16 @@ B2
 ## Structure du projet
 
 ```
-PROJET FINAL PORTFOLIO
-├── index.html          # Page principale
-├── style.css           # Styles personnalisés
-├── image1.png          # Illustration Hero
-├── image2.png          # Illustration About
-├── image3.png          # Projet 1
-├── image4.png          # Projet 2
-├── image5.png          # Projet 3
-├── image6.png          # Illustration Contact
-└── README.md           # Documentation
+PROJET FINAL PORTFOLIO 
+- index.html          # Page principale
+- style.css           # Styles personnalisés
+- image1.png          # Illustration Hero
+- image2.png          # Illustration About
+- image3.png          # Projet 1
+- image4.png          # Projet 2
+- image5.png          # Projet 3
+- image6.png          # Illustration Contact
+- README.md           # Documentation
 ```
 
 ---
@@ -53,7 +53,7 @@ PROJET FINAL PORTFOLIO
 
 ---
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 ### Pages/Sections :
 -  **Accueil** - Hero avec présentation
@@ -80,11 +80,10 @@ PROJET FINAL PORTFOLIO
 Lien du site : 
 
 ### Déployer sur GitHub Pages :
-1. Créez un dépôt GitHub
-2. Poussez votre code
-3. Allez dans Settings → Pages
-4. Sélectionnez la branche `main`
-5. Votre site sera accessible à l'URL ci-dessus
+1. Créer un dépôt GitHub
+2. Pousser le code source
+3. Aller dans Settings → Pages
+4. Sélectionner la branche `main`
 
 
 ---
@@ -108,4 +107,5 @@ Lien du site :
 ## Licence
 
 Ce projet est réalisé dans le cadre du cours **2FCSS - Frameworks CSS** à l'École Hexagone.
+
 
